@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "name": "untitled-lottery-game",
+  "kind": "lottery_game",
+  "mode": "parent-only",
+  "childManaged": false,
+  "keyType": "bundle-name",
+  "urlTemplate": "https://untitled-world.github.io/untitled-lottery-game/{path}",
+  "deliveryBaseUrl": "https://untitled-world.github.io/untitled-lottery-game/",
+  "status": "ready"
+}
