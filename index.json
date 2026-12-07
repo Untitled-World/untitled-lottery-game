@@ -3,7 +3,7 @@
   "name": "untitled-lottery-game",
   "kind": "lottery_game",
   "assetVersion": "7.1.0.95",
-  "updatedAt": "2026-11-28T10:24:16.199530+00:00",
+  "updatedAt": "2026-12-08T03:54:50.566223+09:00",
   "bundleCount": 15,
   "fileCount": 1742,
   "totalBytes": 64066098,
@@ -57,12 +57,13 @@
       "height": 512
     },
     {
-      "path": "new_year_2022/effect_ohana04.png",
+      "path": "new_year_2022/effect_ohana04-2.png",
       "bundleName": "lottery_game/new_year_2022",
       "sha256": "cc051d2241fdd16aacdba919239e2de94a763e9f57987b2dd0c4b6dafcbb9290",
       "size": 6063,
       "width": 161,
-      "height": 156
+      "height": 156,
+      "sourceName": "effect_ohana04"
     },
     {
       "path": "new_year_2022/balloon_hint.png",
@@ -81,12 +82,13 @@
       "height": 380
     },
     {
-      "path": "new_year_2022/arrow_01.png",
+      "path": "new_year_2022/arrow_01-2.png",
       "bundleName": "lottery_game/new_year_2022",
       "sha256": "0385980851d33e88f2f88f361c9e88cae8b2bc3ddfb94e8838a1b923df33d0cf",
       "size": 3066,
       "width": 305,
-      "height": 66
+      "height": 66,
+      "sourceName": "arrow_01"
     },
     {
       "path": "new_year_2022/bg_02.png",
@@ -153,12 +155,13 @@
       "height": 512
     },
     {
-      "path": "new_year_2022/effect_ohana04-2.png",
+      "path": "new_year_2022/effect_ohana04.png",
       "bundleName": "lottery_game/new_year_2022",
       "sha256": "918db96ef94d202f8c8b3e8c19c8e07c410917f7f8d6c445fbe474f668736c80",
       "size": 6037,
       "width": 161,
-      "height": 161
+      "height": 161,
+      "sourceName": "effect_ohana04-2"
     },
     {
       "path": "new_year_2022/bg_02-2.png",
@@ -169,12 +172,13 @@
       "height": 320
     },
     {
-      "path": "new_year_2022/effect_ohana01.png",
+      "path": "new_year_2022/effect_ohana01-2.png",
       "bundleName": "lottery_game/new_year_2022",
       "sha256": "46e54d4c00a7cacce9df4e82b3693ef9deb95e16fa24b6832f228bce25ade390",
       "size": 6189,
       "width": 161,
-      "height": 156
+      "height": 156,
+      "sourceName": "effect_ohana01"
     },
     {
       "path": "new_year_2022/tex_live_light_04.png",
@@ -217,12 +221,13 @@
       "height": 128
     },
     {
-      "path": "new_year_2022/effect_ohana01-2.png",
+      "path": "new_year_2022/effect_ohana01.png",
       "bundleName": "lottery_game/new_year_2022",
       "sha256": "49e352b49cbc18bb8837b5e41daeea43eea8367ba1787f5cb8e0cc254b1b88f0",
       "size": 6185,
       "width": 161,
-      "height": 161
+      "height": 161,
+      "sourceName": "effect_ohana01-2"
     },
     {
       "path": "new_year_2022/img_ougi.png",
@@ -273,12 +278,13 @@
       "height": 380
     },
     {
-      "path": "new_year_2022/arrow_01-2.png",
+      "path": "new_year_2022/arrow_01.png",
       "bundleName": "lottery_game/new_year_2022",
       "sha256": "e0b3e20ef6785bc89e8f7c9f17b39b31470bfca65a716935b3143cdfefff16e8",
       "size": 3330,
       "width": 370,
-      "height": 66
+      "height": 66,
+      "sourceName": "arrow_01-2"
     },
     {
       "path": "new_year_2022/Default-ParticleSystem.png",
@@ -313,20 +319,22 @@
       "height": 122
     },
     {
-      "path": "new_year_2022/effect_ohana02.png",
+      "path": "new_year_2022/effect_ohana02-2.png",
       "bundleName": "lottery_game/new_year_2022",
       "sha256": "f12183b5372f8cfa1365747ac44f8b859b009b95f8be1f7852193413e383f0c7",
       "size": 6330,
       "width": 161,
-      "height": 156
+      "height": 156,
+      "sourceName": "effect_ohana02"
     },
     {
-      "path": "new_year_2022/effect_ohana02-2.png",
+      "path": "new_year_2022/effect_ohana02.png",
       "bundleName": "lottery_game/new_year_2022",
       "sha256": "d26c1c6f96d7ea9fec82f36a64b13547b026f132716b5b90ea86a1de3ba0341a",
       "size": 6311,
       "width": 161,
-      "height": 161
+      "height": 161,
+      "sourceName": "effect_ohana02-2"
     },
     {
       "path": "new_year_2022/omikujiBOXcover-2.png",
@@ -897,12 +905,13 @@
       "height": 161
     },
     {
-      "path": "new_year_2023/arrow_01.png",
+      "path": "new_year_2023/arrow_01-2.png",
       "bundleName": "lottery_game/new_year_2023",
       "sha256": "b041ef86ea35f7f4ed003a361979723d1a9f5b92fa4b27fb5374fae6c1b26c90",
       "size": 3066,
       "width": 305,
-      "height": 66
+      "height": 66,
+      "sourceName": "arrow_01"
     },
     {
       "path": "new_year_2023/bg_img_01.png",
@@ -953,12 +962,13 @@
       "height": 110
     },
     {
-      "path": "new_year_2023/tex_omikuji_par.png",
+      "path": "new_year_2023/tex_omikuji_par-2.png",
       "bundleName": "lottery_game/new_year_2023",
       "sha256": "8841a7b524e63a942d8514e4ced3ed3f6f9702d6221e2b2a019e7a1c27d28f99",
       "size": 36640,
       "width": 502,
-      "height": 374
+      "height": 374,
+      "sourceName": "tex_omikuji_par"
     },
     {
       "path": "new_year_2023/omikuji_fusuma-2.png",
@@ -977,12 +987,13 @@
       "height": 320
     },
     {
-      "path": "new_year_2023/effect_ohana01.png",
+      "path": "new_year_2023/effect_ohana01-2.png",
       "bundleName": "lottery_game/new_year_2023",
       "sha256": "46e54d4c00a7cacce9df4e82b3693ef9deb95e16fa24b6832f228bce25ade390",
       "size": 6189,
       "width": 161,
-      "height": 156
+      "height": 156,
+      "sourceName": "effect_ohana01"
     },
     {
       "path": "new_year_2023/bg_01-2.png",
@@ -1169,12 +1180,13 @@
       "height": 380
     },
     {
-      "path": "new_year_2023/arrow_01-2.png",
+      "path": "new_year_2023/arrow_01.png",
       "bundleName": "lottery_game/new_year_2023",
       "sha256": "f5accf70f4e32834486fe546e48e28915e07af69a93170875c4dbebe672a990b",
       "size": 3329,
       "width": 370,
-      "height": 66
+      "height": 66,
+      "sourceName": "arrow_01-2"
     },
     {
       "path": "new_year_2023/omikuji_tmb.png",
@@ -1185,12 +1197,13 @@
       "height": 128
     },
     {
-      "path": "new_year_2023/effect_ohana01-2.png",
+      "path": "new_year_2023/effect_ohana01.png",
       "bundleName": "lottery_game/new_year_2023",
       "sha256": "49e352b49cbc18bb8837b5e41daeea43eea8367ba1787f5cb8e0cc254b1b88f0",
       "size": 6185,
       "width": 161,
-      "height": 161
+      "height": 161,
+      "sourceName": "effect_ohana01-2"
     },
     {
       "path": "new_year_2023/tmb.png",
@@ -1209,12 +1222,13 @@
       "height": 256
     },
     {
-      "path": "new_year_2023/tex_omikuji_par-2.png",
+      "path": "new_year_2023/tex_omikuji_par.png",
       "bundleName": "lottery_game/new_year_2023",
       "sha256": "b33f9abd2c77ac66031c9775d54440a4dac4c64796c88c9f48e1eb46f5040d5a",
       "size": 38678,
       "width": 512,
-      "height": 512
+      "height": 512,
+      "sourceName": "tex_omikuji_par-2"
     },
     {
       "path": "new_year_2023/tex_live_laser.png",
@@ -1961,12 +1975,13 @@
       "height": 112
     },
     {
-      "path": "new_year_2024/icon_tab_all_off.png",
+      "path": "new_year_2024/icon_tab_all_off-2.png",
       "bundleName": "lottery_game/new_year_2024",
       "sha256": "026fc51ce1c73a0143ac37478ab9c5fc05e3fce0f9999139fd579a630097c815",
       "size": 1139,
       "width": 77,
-      "height": 29
+      "height": 29,
+      "sourceName": "icon_tab_all_off"
     },
     {
       "path": "new_year_2024/icon_theaterShop_wh.png",
@@ -3017,12 +3032,13 @@
       "height": 160
     },
     {
-      "path": "new_year_2024/icon_tab_other_off.png",
+      "path": "new_year_2024/icon_tab_other_off-2.png",
       "bundleName": "lottery_game/new_year_2024",
       "sha256": "adec48e367a54c5a069eaed38f3a45d162af25384f5c2a1e3a8d6a04a71bf4d7",
       "size": 1330,
       "width": 82,
-      "height": 30
+      "height": 30,
+      "sourceName": "icon_tab_other_off"
     },
     {
       "path": "new_year_2024/label_mark_lock_S_dbl.png",
@@ -3761,12 +3777,13 @@
       "height": 32
     },
     {
-      "path": "new_year_2024/icon_virtualCoin.png",
+      "path": "new_year_2024/icon_virtualCoin-2.png",
       "bundleName": "lottery_game/new_year_2024",
       "sha256": "f515ebfe3d04dd2db2a563b29ee40205bbb2dc526141a05e2542e46318f897dd",
       "size": 3611,
       "width": 50,
-      "height": 48
+      "height": 48,
+      "sourceName": "icon_virtualCoin"
     },
     {
       "path": "new_year_2024/icon_prvOpen_wh.png",
@@ -3777,12 +3794,13 @@
       "height": 46
     },
     {
-      "path": "new_year_2024/icon_coin.png",
+      "path": "new_year_2024/icon_coin-2.png",
       "bundleName": "lottery_game/new_year_2024",
       "sha256": "479fbedcd9be28e7dbb2a5e672a948d0aad35dc3bb87c7f795b43ae3970406e9",
       "size": 3278,
       "width": 50,
-      "height": 46
+      "height": 46,
+      "sourceName": "icon_coin"
     },
     {
       "path": "new_year_2024/img_ougi.png",
@@ -3825,12 +3843,13 @@
       "height": 48
     },
     {
-      "path": "new_year_2024/effect_ohana01.png",
+      "path": "new_year_2024/effect_ohana01-2.png",
       "bundleName": "lottery_game/new_year_2024",
       "sha256": "46e54d4c00a7cacce9df4e82b3693ef9deb95e16fa24b6832f228bce25ade390",
       "size": 6189,
       "width": 161,
-      "height": 156
+      "height": 156,
+      "sourceName": "effect_ohana01"
     },
     {
       "path": "new_year_2024/effect_ohana03.png",
@@ -5385,12 +5404,13 @@
       "height": 64
     },
     {
-      "path": "new_year_2024/icon_virtualCoin-2.png",
+      "path": "new_year_2024/icon_virtualCoin.png",
       "bundleName": "lottery_game/new_year_2024",
       "sha256": "04ff0c7ece1ca4fa98dfcbe0819beb2c9dfa9d639c1cee560787b18ef3a7c1b6",
       "size": 3602,
       "width": 50,
-      "height": 50
+      "height": 50,
+      "sourceName": "icon_virtualCoin-2"
     },
     {
       "path": "new_year_2024/btn_home_mysekai-2.png",
@@ -6361,12 +6381,13 @@
       "height": 48
     },
     {
-      "path": "new_year_2024/icon_tab_all_off-2.png",
+      "path": "new_year_2024/icon_tab_all_off.png",
       "bundleName": "lottery_game/new_year_2024",
       "sha256": "35a338d43bff22c136e0171122e67587235034d37a713493579e614d1b743d7d",
       "size": 1858,
       "width": 112,
-      "height": 112
+      "height": 112,
+      "sourceName": "icon_tab_all_off-2"
     },
     {
       "path": "new_year_2024/badge_attention-2.png",
@@ -7425,12 +7446,13 @@
       "height": 112
     },
     {
-      "path": "new_year_2024/icon_coin-2.png",
+      "path": "new_year_2024/icon_coin.png",
       "bundleName": "lottery_game/new_year_2024",
       "sha256": "7c3d3d78a7fd0421e9304b388d5d107ba3c9429a87e0f01c8fb4a6e29fa19d55",
       "size": 3225,
       "width": 50,
-      "height": 50
+      "height": 50,
+      "sourceName": "icon_coin-2"
     },
     {
       "path": "new_year_2024/icon_uiNoActive_h32_wh-2.png",
@@ -8889,12 +8911,13 @@
       "height": 112
     },
     {
-      "path": "new_year_2024/icon_tab_other_off-2.png",
+      "path": "new_year_2024/icon_tab_other_off.png",
       "bundleName": "lottery_game/new_year_2024",
       "sha256": "51d2b7e0baab201348ae1d329ec8f617d1c17c7844c4504b4655fb205c47154b",
       "size": 1984,
       "width": 112,
-      "height": 112
+      "height": 112,
+      "sourceName": "icon_tab_other_off-2"
     },
     {
       "path": "new_year_2024/btn_round_h40_wh-2.png",
@@ -10049,12 +10072,13 @@
       "height": 76
     },
     {
-      "path": "new_year_2024/effect_ohana01-2.png",
+      "path": "new_year_2024/effect_ohana01.png",
       "bundleName": "lottery_game/new_year_2024",
       "sha256": "49e352b49cbc18bb8837b5e41daeea43eea8367ba1787f5cb8e0cc254b1b88f0",
       "size": 6185,
       "width": 161,
-      "height": 161
+      "height": 161,
+      "sourceName": "effect_ohana01-2"
     },
     {
       "path": "new_year_2024/eff_square_moya_r8_wh-2.png",
@@ -12233,20 +12257,22 @@
       "height": null
     },
     {
-      "path": "new_year_2025/arrow_01.png",
+      "path": "new_year_2025/arrow_01-2.png",
       "bundleName": "lottery_game/new_year_2025",
       "sha256": "0385980851d33e88f2f88f361c9e88cae8b2bc3ddfb94e8838a1b923df33d0cf",
       "size": 3066,
       "width": 305,
-      "height": 66
+      "height": 66,
+      "sourceName": "arrow_01"
     },
     {
-      "path": "new_year_2025/omikujiBOX.png",
+      "path": "new_year_2025/omikujiBOX-2.png",
       "bundleName": "lottery_game/new_year_2025",
       "sha256": "19de413179d5618bdae861ac6e26b86953362b3850a878630aa250ea0c7711ee",
       "size": 313227,
       "width": 834,
-      "height": 1600
+      "height": 1600,
+      "sourceName": "omikujiBOX"
     },
     {
       "path": "new_year_2025/effect_ohana03.png",
@@ -12257,12 +12283,13 @@
       "height": 161
     },
     {
-      "path": "new_year_2025/effect_ohana04.png",
+      "path": "new_year_2025/effect_ohana04-2.png",
       "bundleName": "lottery_game/new_year_2025",
       "sha256": "cc051d2241fdd16aacdba919239e2de94a763e9f57987b2dd0c4b6dafcbb9290",
       "size": 6063,
       "width": 161,
-      "height": 156
+      "height": 156,
+      "sourceName": "effect_ohana04"
     },
     {
       "path": "new_year_2025/omikujiBOXcover.png",
@@ -12313,12 +12340,13 @@
       "height": 256
     },
     {
-      "path": "new_year_2025/arrow_01-2.png",
+      "path": "new_year_2025/arrow_01.png",
       "bundleName": "lottery_game/new_year_2025",
       "sha256": "e0b3e20ef6785bc89e8f7c9f17b39b31470bfca65a716935b3143cdfefff16e8",
       "size": 3330,
       "width": 370,
-      "height": 66
+      "height": 66,
+      "sourceName": "arrow_01-2"
     },
     {
       "path": "new_year_2025/04_omikuji_result_preview.png",
@@ -12353,12 +12381,13 @@
       "height": 110
     },
     {
-      "path": "new_year_2025/tex_omikuji_par.png",
+      "path": "new_year_2025/tex_omikuji_par-2.png",
       "bundleName": "lottery_game/new_year_2025",
       "sha256": "673fafd6f6c30c28adb8a2f9f4f989ad35a7edc04d8a4b6de86e69f274113be4",
       "size": 36647,
       "width": 502,
-      "height": 374
+      "height": 374,
+      "sourceName": "tex_omikuji_par"
     },
     {
       "path": "new_year_2025/bg_02.png",
@@ -12425,12 +12454,13 @@
       "height": 380
     },
     {
-      "path": "new_year_2025/tex_omikuji_par-2.png",
+      "path": "new_year_2025/tex_omikuji_par.png",
       "bundleName": "lottery_game/new_year_2025",
       "sha256": "b98f4d34c5691550295b9a93955ced194866351a6cccf0d9161a10ee630901ee",
       "size": 38686,
       "width": 512,
-      "height": 512
+      "height": 512,
+      "sourceName": "tex_omikuji_par-2"
     },
     {
       "path": "new_year_2025/bg_01.png",
@@ -12545,12 +12575,13 @@
       "height": 512
     },
     {
-      "path": "new_year_2025/effect_ohana04-2.png",
+      "path": "new_year_2025/effect_ohana04.png",
       "bundleName": "lottery_game/new_year_2025",
       "sha256": "918db96ef94d202f8c8b3e8c19c8e07c410917f7f8d6c445fbe474f668736c80",
       "size": 6037,
       "width": 161,
-      "height": 161
+      "height": 161,
+      "sourceName": "effect_ohana04-2"
     },
     {
       "path": "new_year_2025/bg_01-2.png",
@@ -12609,12 +12640,13 @@
       "height": 380
     },
     {
-      "path": "new_year_2025/omikujiBOX-2.png",
+      "path": "new_year_2025/omikujiBOX.png",
       "bundleName": "lottery_game/new_year_2025",
       "sha256": "f8fffde431a4cc1ee89309d4d6b0742a98f88d2fb0c44e62c891ea427da3b6a5",
       "size": 319731,
       "width": 834,
-      "height": 1600
+      "height": 1600,
+      "sourceName": "omikujiBOX-2"
     },
     {
       "path": "new_year_2025_material/bird_MORE MORE JUMP.png",
@@ -13137,12 +13169,13 @@
       "height": 161
     },
     {
-      "path": "new_year_2026/effect_ohana04.png",
+      "path": "new_year_2026/effect_ohana04-2.png",
       "bundleName": "lottery_game/new_year_2026",
       "sha256": "cc051d2241fdd16aacdba919239e2de94a763e9f57987b2dd0c4b6dafcbb9290",
       "size": 6063,
       "width": 161,
-      "height": 156
+      "height": 156,
+      "sourceName": "effect_ohana04"
     },
     {
       "path": "new_year_2026/FOT-RodinNTLGPro-DB SDF_Base Atlas.png",
@@ -13345,12 +13378,13 @@
       "height": 110
     },
     {
-      "path": "new_year_2026/effect_ohana04-2.png",
+      "path": "new_year_2026/effect_ohana04.png",
       "bundleName": "lottery_game/new_year_2026",
       "sha256": "918db96ef94d202f8c8b3e8c19c8e07c410917f7f8d6c445fbe474f668736c80",
       "size": 6037,
       "width": 161,
-      "height": 161
+      "height": 161,
+      "sourceName": "effect_ohana04-2"
     },
     {
       "path": "new_year_2026/tex_live_light_04.png",
